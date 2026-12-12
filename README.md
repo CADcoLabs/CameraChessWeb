@@ -37,11 +37,6 @@ Do you have ideas, bugs to report or training footage? Join our [Discord Server]
 The app runs in your browser and works offline after the first visit.
 See the FAQ in the app for camera setup and other help.
 
-## For developers
-
-The move detection is available as a library, [@chesscam/recorder](https://www.npmjs.com/package/@chesscam/recorder)
-(MIT): point it at a `<video>` of a board and get the moves as SAN/PGN, all in the browser.
-
 ## Model
 
 The model is a MobileNetV4 encoder with a transformer decoder based on
