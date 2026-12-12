@@ -16,6 +16,7 @@ const COMPONENTS = {
   upload: <Link href="https://www.chesscam.net/upload" />,
   play: <Link href="https://www.chesscam.net/play" />,
   broadcast: <Link href="https://www.chesscam.net/broadcast" />,
+  chessqueries: <Link href="https://github.com/JSeytre/chessqueries" />,
   hf: <Link href="https://huggingface.co/PBatch23888/chesscam-mobilenetv4" />,
   license: <Link href="https://huggingface.co/PBatch23888/chesscam-mobilenetv4/blob/main/LICENSE" />,
   notice: <Link href="https://huggingface.co/PBatch23888/chesscam-mobilenetv4/blob/main/NOTICE" />,

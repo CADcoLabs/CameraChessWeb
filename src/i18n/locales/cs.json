@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Jaké licence se vztahují na model rozpoznávání šachovnice?",
-      "answer": "Model je enkodér MobileNetV4 s vlastním transformerovým dekodérem, zveřejněný na <hf>Hugging Face</hf>. Jeho váhy jsou dostupné pod <license>licencí MIT</license>. Podrobnosti najdeš v <notice>NOTICE</notice>."
+      "answer": "Model používá architekturu <chessqueries>ChessQueries</chessqueries> (64 naučených dotazů na pole a transformerový dekodér) s enkodérem MobileNetV4 a je zveřejněný na <hf>Hugging Face</hf>. Jeho váhy jsou dostupné pod <license>licencí MIT</license>. Podrobnosti najdeš v <notice>NOTICE</notice>."
     },
     "openSource": {
       "question": "Je ChessCam open source?",

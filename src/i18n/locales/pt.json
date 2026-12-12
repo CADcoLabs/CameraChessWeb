@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Quais licenças cobrem o modelo de reconhecimento do tabuleiro?",
-      "answer": "O modelo é um codificador MobileNetV4 com um decodificador transformer próprio, publicado no <hf>Hugging Face</hf>. Seus pesos estão disponíveis sob a <license>licença MIT</license>. Veja o <notice>NOTICE</notice> para mais detalhes."
+      "answer": "O modelo usa a arquitetura <chessqueries>ChessQueries</chessqueries> (64 consultas aprendidas, uma por casa, e um decodificador transformer) com um codificador MobileNetV4, e está publicado no <hf>Hugging Face</hf>. Seus pesos estão disponíveis sob a <license>licença MIT</license>. Veja o <notice>NOTICE</notice> para mais detalhes."
     },
     "openSource": {
       "question": "O ChessCam é de código aberto?",

@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "بساط کی شناخت کے ماڈل پر کون سے لائسنس لاگو ہیں؟",
-      "answer": "یہ ماڈل ایک MobileNetV4 انکوڈر اور ایک اپنے بنائے ہوئے ٹرانسفارمر ڈیکوڈر پر مشتمل ہے، اور <hf>Hugging Face</hf> پر شائع ہے۔ اس کے ویٹس <license>MIT لائسنس</license> کے تحت دستیاب ہیں۔ تفصیل کے لیے <notice>NOTICE</notice> دیکھیں۔"
+      "answer": "یہ ماڈل <chessqueries>ChessQueries</chessqueries> آرکیٹیکچر (خانوں کے 64 سیکھے ہوئے کوئریز اور ایک ٹرانسفارمر ڈیکوڈر) کے ساتھ ایک MobileNetV4 انکوڈر استعمال کرتا ہے، اور <hf>Hugging Face</hf> پر شائع ہے۔ اس کے ویٹس <license>MIT لائسنس</license> کے تحت دستیاب ہیں۔ تفصیل کے لیے <notice>NOTICE</notice> دیکھیں۔"
     },
     "openSource": {
       "question": "کیا ChessCam اوپن سورس ہے؟",

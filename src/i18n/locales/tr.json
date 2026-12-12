@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Tahta tanıma modeli hangi lisanslarla sunuluyor?",
-      "answer": "Model, özel bir transformer kod çözücüye sahip bir MobileNetV4 kodlayıcıdır ve <hf>Hugging Face</hf>'te yayınlanmıştır. Ağırlıkları <license>MIT lisansı</license> altında sunulur. Ayrıntılar için <notice>NOTICE</notice> dosyasına bak."
+      "answer": "Model, MobileNetV4 kodlayıcıyla birlikte <chessqueries>ChessQueries</chessqueries> mimarisini (64 öğrenilmiş kare sorgusu ve bir transformer kod çözücü) kullanır ve <hf>Hugging Face</hf>'te yayınlanmıştır. Ağırlıkları <license>MIT lisansı</license> altında sunulur. Ayrıntılar için <notice>NOTICE</notice> dosyasına bak."
     },
     "openSource": {
       "question": "ChessCam açık kaynak mı?",

@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "बोर्ड पहचानने वाले मॉडल पर कौन-से लाइसेंस लागू होते हैं?",
-      "answer": "यह मॉडल एक MobileNetV4 एनकोडर और एक कस्टम ट्रांसफ़ॉर्मर डिकोडर से बना है, और <hf>Hugging Face</hf> पर प्रकाशित है। इसके वेट्स <license>MIT लाइसेंस</license> के तहत उपलब्ध हैं। ज़्यादा जानकारी के लिए <notice>NOTICE</notice> देखें।"
+      "answer": "यह मॉडल <chessqueries>ChessQueries</chessqueries> आर्किटेक्चर (64 सीखी गई खाना-क्वेरी और एक ट्रांसफ़ॉर्मर डिकोडर) और एक MobileNetV4 एनकोडर का उपयोग करता है, और <hf>Hugging Face</hf> पर प्रकाशित है। इसके वेट्स <license>MIT लाइसेंस</license> के तहत उपलब्ध हैं। ज़्यादा जानकारी के लिए <notice>NOTICE</notice> देखें।"
     },
     "openSource": {
       "question": "क्या ChessCam ओपन सोर्स है?",
