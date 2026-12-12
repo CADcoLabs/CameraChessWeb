@@ -49,6 +49,11 @@ The model is a MobileNetV4 encoder with a transformer decoder based on
 [ChessQueries](https://github.com/JSeytre/chessqueries) ([paper](https://arxiv.org/abs/2608.30762)), which reads
 the board with 64 learned square queries. It is published on [Hugging Face](https://huggingface.co/PBatch23888/chesscam-mobilenetv4).
 
+## Tracker
+
+The tracker uses a beam search over the possible games to turn the model's readings into moves, and is published at
+[ChessCamRecorder](https://github.com/Pbatch/ChessCamRecorder) (`@chesscam/recorder` on npm).
+
 ## Contributors ✨
 
 Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
