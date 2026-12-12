@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Које лиценце покривају модел за препознавање табле?",
-      "answer": "Модел користи <chessqueries>ChessQueries</chessqueries> архитектуру (64 научена упита за поља и transformer декодер) са MobileNetV4 енкодером и објављен је на <hf>Hugging Face</hf>. Његове тежине су доступне под <license>MIT лиценцом</license>. Детаље погледај у <notice>NOTICE</notice>."
+      "answer": "Модел је MobileNetV4 енкодер са transformer декодером заснованим на <chessqueries>ChessQueries</chessqueries> (64 научена упита за поља), објављен на <hf>Hugging Face</hf>. Његове тежине су доступне под <license>MIT лиценцом</license>. Детаље погледај у <notice>NOTICE</notice>."
     },
     "openSource": {
       "question": "Да ли је ChessCam отвореног кода?",

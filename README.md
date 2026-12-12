@@ -36,9 +36,9 @@ See the FAQ in the app for camera setup and other help.
 
 ## Model
 
-The model uses the [ChessQueries](https://github.com/JSeytre/chessqueries) architecture
-([paper](https://arxiv.org/abs/2608.30762)): 64 learned square queries and a transformer decoder, with a
-MobileNetV4 encoder. It is published on [Hugging Face](https://huggingface.co/PBatch23888/chesscam-mobilenetv4).
+The model is a MobileNetV4 encoder with a transformer decoder based on
+[ChessQueries](https://github.com/JSeytre/chessqueries) ([paper](https://arxiv.org/abs/2608.30762)), which reads
+the board with 64 learned square queries. It is published on [Hugging Face](https://huggingface.co/PBatch23888/chesscam-mobilenetv4).
 
 ## Contributors ✨
 

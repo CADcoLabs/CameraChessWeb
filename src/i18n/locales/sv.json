@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Vilka licenser gäller för brädigenkänningsmodellen?",
-      "answer": "Modellen använder <chessqueries>ChessQueries</chessqueries>-arkitekturen (64 inlärda rutfrågor och en transformer-avkodare) med en MobileNetV4-kodare och är publicerad på <hf>Hugging Face</hf>. Dess vikter finns under <license>MIT-licensen</license>. Se <notice>NOTICE</notice> för detaljer."
+      "answer": "Modellen är en MobileNetV4-kodare med en transformer-avkodare baserad på <chessqueries>ChessQueries</chessqueries> (64 inlärda rutfrågor), publicerad på <hf>Hugging Face</hf>. Dess vikter finns under <license>MIT-licensen</license>. Se <notice>NOTICE</notice> för detaljer."
     },
     "openSource": {
       "question": "Är ChessCam öppen källkod?",

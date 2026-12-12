@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Koje licence pokrivaju model za prepoznavanje ploče?",
-      "answer": "Model koristi arhitekturu <chessqueries>ChessQueries</chessqueries> (64 naučena upita za polja i transformer dekoder) s MobileNetV4 koderom, a objavljen je na <hf>Hugging Face</hf>. Njegove težine dostupne su pod <license>MIT licencom</license>. Pojedinosti potraži u <notice>NOTICE</notice>."
+      "answer": "Model je MobileNetV4 koder s transformer dekoderom temeljenim na <chessqueries>ChessQueries</chessqueries> (64 naučena upita za polja), objavljen na <hf>Hugging Face</hf>. Njegove težine dostupne su pod <license>MIT licencom</license>. Pojedinosti potraži u <notice>NOTICE</notice>."
     },
     "openSource": {
       "question": "Je li ChessCam otvorenog koda?",

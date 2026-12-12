@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Mô hình nhận dạng bàn cờ dùng giấy phép nào?",
-      "answer": "Mô hình dùng kiến trúc <chessqueries>ChessQueries</chessqueries> (64 truy vấn ô cờ được học và một bộ giải mã transformer) với bộ mã hóa MobileNetV4, được công bố trên <hf>Hugging Face</hf>. Trọng số của nó được cung cấp theo <license>giấy phép MIT</license>. Xem <notice>NOTICE</notice> để biết chi tiết."
+      "answer": "Mô hình là một bộ mã hóa MobileNetV4 với bộ giải mã transformer dựa trên <chessqueries>ChessQueries</chessqueries> (64 truy vấn ô cờ được học), được công bố trên <hf>Hugging Face</hf>. Trọng số của nó được cung cấp theo <license>giấy phép MIT</license>. Xem <notice>NOTICE</notice> để biết chi tiết."
     },
     "openSource": {
       "question": "ChessCam có mã nguồn mở không?",

@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "보드 인식 모델에는 어떤 라이선스가 적용되나요?",
-      "answer": "이 모델은 <chessqueries>ChessQueries</chessqueries> 아키텍처(학습된 64개의 칸 쿼리와 트랜스포머 디코더)에 MobileNetV4 인코더를 사용하며 <hf>Hugging Face</hf>에 공개되어 있습니다. 가중치는 <license>MIT 라이선스</license>로 제공됩니다. 자세한 내용은 <notice>NOTICE</notice>를 참고하세요."
+      "answer": "이 모델은 MobileNetV4 인코더와 <chessqueries>ChessQueries</chessqueries> 기반 트랜스포머 디코더(학습된 64개의 칸 쿼리)로 이루어져 있으며 <hf>Hugging Face</hf>에 공개되어 있습니다. 가중치는 <license>MIT 라이선스</license>로 제공됩니다. 자세한 내용은 <notice>NOTICE</notice>를 참고하세요."
     },
     "openSource": {
       "question": "ChessCam은 오픈 소스인가요?",

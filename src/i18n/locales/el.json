@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Ποιες άδειες καλύπτουν το μοντέλο αναγνώρισης σκακιέρας;",
-      "answer": "Το μοντέλο χρησιμοποιεί την αρχιτεκτονική <chessqueries>ChessQueries</chessqueries> (64 εκπαιδευμένα ερωτήματα τετραγώνων και έναν αποκωδικοποιητή transformer), με κωδικοποιητή MobileNetV4, και είναι δημοσιευμένο στο <hf>Hugging Face</hf>. Τα βάρη του διατίθενται με την <license>άδεια MIT</license>. Δες το <notice>NOTICE</notice> για λεπτομέρειες."
+      "answer": "Το μοντέλο είναι ένας κωδικοποιητής MobileNetV4 με αποκωδικοποιητή transformer βασισμένο στο <chessqueries>ChessQueries</chessqueries> (64 εκπαιδευμένα ερωτήματα τετραγώνων), δημοσιευμένο στο <hf>Hugging Face</hf>. Τα βάρη του διατίθενται με την <license>άδεια MIT</license>. Δες το <notice>NOTICE</notice> για λεπτομέρειες."
     },
     "openSource": {
       "question": "Είναι το ChessCam ανοιχτού κώδικα;",
