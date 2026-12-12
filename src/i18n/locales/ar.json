@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "ما التراخيص التي تغطي نموذج التعرّف على الرقعة؟",
-      "answer": "يستخدم النموذج بنية <chessqueries>ChessQueries</chessqueries> (64 استعلامًا مُتعلَّمًا للمربعات ومُفكِّك ترميز transformer) مع مُرمِّز MobileNetV4، وهو منشور على <hf>Hugging Face</hf>. أوزانه متاحة بموجب <license>ترخيص MIT</license>. راجع <notice>NOTICE</notice> للتفاصيل."
+      "answer": "النموذج عبارة عن مُرمِّز MobileNetV4 مع مُفكِّك ترميز transformer مبني على <chessqueries>ChessQueries</chessqueries> (64 استعلامًا مُتعلَّمًا للمربعات)، وهو منشور على <hf>Hugging Face</hf>. أوزانه متاحة بموجب <license>ترخيص MIT</license>. راجع <notice>NOTICE</notice> للتفاصيل."
     },
     "openSource": {
       "question": "هل ChessCam مفتوح المصدر؟",

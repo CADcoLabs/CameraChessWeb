@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Quelles licences couvrent le modèle de reconnaissance de l'échiquier ?",
-      "answer": "Le modèle utilise l'architecture <chessqueries>ChessQueries</chessqueries> (64 requêtes apprises, une par case, et un décodeur transformer) avec un encodeur MobileNetV4 ; il est publié sur <hf>Hugging Face</hf>. Ses poids sont disponibles sous la <license>licence MIT</license>. Consultez le fichier <notice>NOTICE</notice> pour plus de détails."
+      "answer": "Le modèle associe un encodeur MobileNetV4 à un décodeur transformer basé sur <chessqueries>ChessQueries</chessqueries> (64 requêtes apprises, une par case) ; il est publié sur <hf>Hugging Face</hf>. Ses poids sont disponibles sous la <license>licence MIT</license>. Consultez le fichier <notice>NOTICE</notice> pour plus de détails."
     },
     "openSource": {
       "question": "ChessCam est-il open source ?",

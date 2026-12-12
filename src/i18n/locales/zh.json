@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "棋盘识别模型使用什么许可证？",
-      "answer": "该模型采用 <chessqueries>ChessQueries</chessqueries> 架构（64 个学习得到的格子查询和一个 Transformer 解码器），配合 MobileNetV4 编码器，发布在 <hf>Hugging Face</hf> 上。其权重以 <license>MIT 许可证</license>提供。详情请参见 <notice>NOTICE</notice>。"
+      "answer": "该模型由 MobileNetV4 编码器和基于 <chessqueries>ChessQueries</chessqueries> 的 Transformer 解码器（64 个学习得到的格子查询）组成，发布在 <hf>Hugging Face</hf> 上。其权重以 <license>MIT 许可证</license>提供。详情请参见 <notice>NOTICE</notice>。"
     },
     "openSource": {
       "question": "ChessCam 是开源的吗？",

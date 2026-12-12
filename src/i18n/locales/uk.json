@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Під якими ліцензіями модель розпізнавання дошки?",
-      "answer": "Модель використовує архітектуру <chessqueries>ChessQueries</chessqueries> (64 навчені запити для клітинок і декодер-трансформер) з кодувальником MobileNetV4 та опублікована на <hf>Hugging Face</hf>. Її ваги доступні за <license>ліцензією MIT</license>. Докладніше див. <notice>NOTICE</notice>."
+      "answer": "Модель — це кодувальник MobileNetV4 із декодером-трансформером на основі <chessqueries>ChessQueries</chessqueries> (64 навчені запити для клітинок), опублікована на <hf>Hugging Face</hf>. Її ваги доступні за <license>ліцензією MIT</license>. Докладніше див. <notice>NOTICE</notice>."
     },
     "openSource": {
       "question": "Чи має ChessCam відкритий код?",

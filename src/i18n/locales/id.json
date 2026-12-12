@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Lisensi apa yang berlaku untuk model pengenalan papan?",
-      "answer": "Model ini memakai arsitektur <chessqueries>ChessQueries</chessqueries> (64 kueri petak yang dipelajari dan decoder transformer) dengan encoder MobileNetV4, dan diterbitkan di <hf>Hugging Face</hf>. Bobotnya tersedia di bawah <license>lisensi MIT</license>. Lihat <notice>NOTICE</notice> untuk detailnya."
+      "answer": "Model ini adalah encoder MobileNetV4 dengan decoder transformer berbasis <chessqueries>ChessQueries</chessqueries> (64 kueri petak yang dipelajari), diterbitkan di <hf>Hugging Face</hf>. Bobotnya tersedia di bawah <license>lisensi MIT</license>. Lihat <notice>NOTICE</notice> untuk detailnya."
     },
     "openSource": {
       "question": "Apakah ChessCam sumber terbuka?",

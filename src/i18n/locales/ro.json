@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Ce licențe acoperă modelul de recunoaștere a tablei?",
-      "answer": "Modelul folosește arhitectura <chessqueries>ChessQueries</chessqueries> (64 de interogări învățate, câte una pe pătrat, și un decoder transformer) cu un encoder MobileNetV4 și este publicat pe <hf>Hugging Face</hf>. Ponderile sale sunt disponibile sub <license>licența MIT</license>. Vezi <notice>NOTICE</notice> pentru detalii."
+      "answer": "Modelul este un encoder MobileNetV4 cu un decoder transformer bazat pe <chessqueries>ChessQueries</chessqueries> (64 de interogări învățate, câte una pe pătrat), publicat pe <hf>Hugging Face</hf>. Ponderile sale sunt disponibile sub <license>licența MIT</license>. Vezi <notice>NOTICE</notice> pentru detalii."
     },
     "openSource": {
       "question": "Este ChessCam open source?",

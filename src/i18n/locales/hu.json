@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Milyen licencek vonatkoznak a táblafelismerő modellre?",
-      "answer": "A modell a <chessqueries>ChessQueries</chessqueries> architektúrát használja (64 tanult mezőlekérdezés és egy transformer dekódoló) MobileNetV4 kódolóval, és a <hf>Hugging Face</hf> oldalon érhető el. A súlyai az <license>MIT licenc</license> alatt érhetők el. A részletekért lásd a <notice>NOTICE</notice> fájlt."
+      "answer": "A modell egy MobileNetV4 kódoló egy <chessqueries>ChessQueries</chessqueries> alapú transformer dekódolóval (64 tanult mezőlekérdezés), a <hf>Hugging Face</hf> oldalon közzétéve. A súlyai az <license>MIT licenc</license> alatt érhetők el. A részletekért lásd a <notice>NOTICE</notice> fájlt."
     },
     "openSource": {
       "question": "Nyílt forráskódú a ChessCam?",

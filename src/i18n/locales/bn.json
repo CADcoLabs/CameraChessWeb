@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "বোর্ড শনাক্তকরণ মডেলে কোন লাইসেন্স প্রযোজ্য?",
-      "answer": "মডেলটি <chessqueries>ChessQueries</chessqueries> আর্কিটেকচার (৬৪টি শেখা বর্গ-কোয়েরি ও একটি ট্রান্সফর্মার ডিকোডার) ব্যবহার করে, সঙ্গে একটি MobileNetV4 এনকোডার, এবং এটি <hf>Hugging Face</hf>-এ প্রকাশিত। এর ওয়েটগুলো <license>MIT লাইসেন্স</license>-এর অধীনে পাওয়া যায়। বিস্তারিত জানতে <notice>NOTICE</notice> দেখুন।"
+      "answer": "মডেলটি একটি MobileNetV4 এনকোডার ও <chessqueries>ChessQueries</chessqueries>-ভিত্তিক একটি ট্রান্সফর্মার ডিকোডার (৬৪টি শেখা বর্গ-কোয়েরি), যা <hf>Hugging Face</hf>-এ প্রকাশিত। এর ওয়েটগুলো <license>MIT লাইসেন্স</license>-এর অধীনে পাওয়া যায়। বিস্তারিত জানতে <notice>NOTICE</notice> দেখুন।"
     },
     "openSource": {
       "question": "ChessCam কি ওপেন সোর্স?",
