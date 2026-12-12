@@ -1,6 +1,6 @@
 // Downloads the piece model named in src/model.json from Hugging Face into public/models, with its LICENSE and
 // NOTICE, so the site serves its own copy. Runs before `npm start` and `npm run build`; does nothing if the model
-// is already there with the right hash.
+// is already there with the right hash and came from the pinned commit.
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -22,7 +22,10 @@ const download = async (name) => {
 
 fs.mkdirSync(dir, { recursive: true });
 const target = path.join(dir, model.file);
-if (fs.existsSync(target) && sha256(target) === model.sha256) {
+// The Hugging Face commit the files were downloaded from: a new commit can change LICENSE or NOTICE but not the model
+const stamp = path.join(dir, ".commit");
+const stamped = fs.existsSync(stamp) && fs.readFileSync(stamp, "utf8") === model.commit;
+if (stamped && fs.existsSync(target) && sha256(target) === model.sha256) {
   process.exit(0);
 }
 
@@ -43,3 +46,4 @@ for (const name of fs.readdirSync(dir)) {
   }
 }
 fs.writeFileSync(target, bytes);
+fs.writeFileSync(stamp, model.commit);
