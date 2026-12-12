@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "Под какими лицензиями модель распознавания доски?",
-      "answer": "Модель — это кодировщик MobileNetV4 с собственным декодером-трансформером, опубликованная на <hf>Hugging Face</hf>. Её веса доступны по <license>лицензии MIT</license>. Подробнее см. <notice>NOTICE</notice>."
+      "answer": "Модель использует архитектуру <chessqueries>ChessQueries</chessqueries> (64 обучаемых запроса для клеток и декодер-трансформер) с кодировщиком MobileNetV4 и опубликована на <hf>Hugging Face</hf>. Её веса доступны по <license>лицензии MIT</license>. Подробнее см. <notice>NOTICE</notice>."
     },
     "openSource": {
       "question": "У ChessCam открытый исходный код?",

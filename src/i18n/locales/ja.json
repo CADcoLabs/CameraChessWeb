@@ -305,7 +305,7 @@
     },
     "licences": {
       "question": "盤面認識モデルのライセンスは？",
-      "answer": "このモデルは MobileNetV4 エンコーダーと独自の Transformer デコーダーを組み合わせたもので、<hf>Hugging Face</hf> で公開しています。重みは <license>MIT ライセンス</license>で利用できます。詳しくは <notice>NOTICE</notice> をご覧ください。"
+      "answer": "このモデルは <chessqueries>ChessQueries</chessqueries> アーキテクチャ（学習済みの 64 個のマス用クエリと Transformer デコーダー）に MobileNetV4 エンコーダーを組み合わせたもので、<hf>Hugging Face</hf> で公開しています。重みは <license>MIT ライセンス</license>で利用できます。詳しくは <notice>NOTICE</notice> をご覧ください。"
     },
     "openSource": {
       "question": "ChessCam はオープンソースですか？",
