@@ -13,6 +13,8 @@ Please report any bugs on Discord, and we will fix them promptly.
 
 [![Discord](https://img.shields.io/badge/Discord-00c8d6?logo=discord&logoColor=white&style=flat)](https://discord.gg/3yQth8YBp8)
 [![All Contributors](https://img.shields.io/badge/all_contributors-10-orange.svg?style=flat-square)](#contributors-)
+[![Licence: AGPL-3.0](https://img.shields.io/badge/licence-AGPL--3.0-blue?style=flat)](LICENSE.md)
+[![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20model-chesscam--mobilenetv4-ffd21e?style=flat)](https://huggingface.co/PBatch23888/chesscam-mobilenetv4)
 
 Replace Chess eBoards with your phone camera using ChessCam (https://www.chesscam.net).
 
@@ -34,11 +36,23 @@ Do you have ideas, bugs to report or training footage? Join our [Discord Server]
 The app runs in your browser and works offline after the first visit.
 See the FAQ in the app for camera setup and other help.
 
+## For developers
+
+[![npm](https://img.shields.io/npm/v/@chesscam/recorder?style=flat)](https://www.npmjs.com/package/@chesscam/recorder)
+
+The move detection is available as a library, [@chesscam/recorder](https://www.npmjs.com/package/@chesscam/recorder)
+(MIT): point it at a `<video>` of a board and get the moves as SAN/PGN, all in the browser.
+
 ## Model
 
 The model is a MobileNetV4 encoder with a transformer decoder based on
 [ChessQueries](https://github.com/JSeytre/chessqueries) ([paper](https://arxiv.org/abs/2608.30762)), which reads
 the board with 64 learned square queries. It is published on [Hugging Face](https://huggingface.co/PBatch23888/chesscam-mobilenetv4).
+
+## Tracker
+
+The tracker uses a beam search over the possible games to turn the model's readings into moves, and is published at
+[ChessCamRecorder](https://github.com/Pbatch/ChessCamRecorder) (`@chesscam/recorder` on npm).
 
 ## Contributors ✨
 
