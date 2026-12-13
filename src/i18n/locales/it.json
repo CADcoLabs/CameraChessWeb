@@ -154,6 +154,11 @@
     "selected": "Scacchiera: {{number}}",
     "item": "Scacchiera {{number}}"
   },
+  "timeControl": {
+    "select": "Scegli una cadenza",
+    "selected": "Cadenza: {{name}}",
+    "none": "Senza orologio"
+  },
   "play": {
     "selectGame": "Scegli una partita",
     "selectedGame": "Partita: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Posiziona la fotocamera (vedi \"Come posiziono la fotocamera?\").",
       "step4": "Scegli il turno della trasmissione da <b>Scegli uno studio</b>. Sono elencati solo i turni che puoi modificare.",
       "step5": "Scegli il numero della scacchiera, da 1 a 64, da <b>Scegli una scacchiera</b>.",
+      "timeControl": "Per mostrare gli orologi su Lichess, scegli la cadenza della partita da <b>Scegli una cadenza</b>. Lichess calcola gli orologi dal tempo impiegato per ogni mossa, quindi sono stime.",
       "step6": "Premi il pulsante rosso di registrazione sopra il video, o il tasto <b>K</b>, per iniziare a trasmettere.",
       "moves": "Ogni mossa viene inviata alla trasmissione appena è rilevata, insieme a tutta la partita fino a quel momento. Se l'invio non riesce per un problema di connessione, compare un errore in cima allo schermo, e la mossa successiva recupera ciò che mancava. Fino ad allora non viene reinviato nulla, quindi se l'ultima mossa della partita non viene inviata, controlla la trasmissione su Lichess."
     },

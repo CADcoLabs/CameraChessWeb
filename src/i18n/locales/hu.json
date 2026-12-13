@@ -154,6 +154,11 @@
     "selected": "Tábla: {{number}}",
     "item": "{{number}}. tábla"
   },
+  "timeControl": {
+    "select": "Időbeosztás kiválasztása",
+    "selected": "Időbeosztás: {{name}}",
+    "none": "Óra nélkül"
+  },
   "play": {
     "selectGame": "Játszma kiválasztása",
     "selectedGame": "Játszma: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Állítsd be a kamerát (lásd: „Hogyan állítsam be a kamerát?”).",
       "step4": "Válaszd ki a közvetítés fordulóját a <b>Tanulmány kiválasztása</b> menüben. Csak a szerkeszthető fordulók jelennek meg.",
       "step5": "Válaszd ki a tábla számát, 1 és 64 között, a <b>Tábla kiválasztása</b> menüben.",
+      "timeControl": "Ha órát szeretnél látni a Lichessen, válaszd ki a játszma időbeosztását az <b>Időbeosztás kiválasztása</b> menüben. A Lichess az egyes lépésekre fordított időből számolja ki az órákat, így ezek becslések.",
       "step6": "A közvetítés indításához nyomd meg a videó fölötti piros felvétel gombot, vagy a <b>K</b> billentyűt.",
       "moves": "Minden lépés a felismerés után azonnal a közvetítésbe kerül, az addigi teljes játszmával együtt. Ha a küldés kapcsolati hiba miatt sikertelen, a képernyő tetején hiba jelenik meg, és a következő lépés pótolja a kimaradtakat. Addig semmi nem kerül újraküldésre, így ha a játszma utolsó lépése nem ment el, ellenőrizd a közvetítést a Lichessen."
     },

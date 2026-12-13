@@ -81,7 +81,7 @@ const ITEMS: { question: Key, blocks: Block[] }[] = [
     blocks: [
       {
         ol: ["faq.broadcast.step1", "faq.broadcast.step2", "faq.broadcast.step3", "faq.broadcast.step4",
-          "faq.broadcast.step5", "faq.broadcast.step6"]
+          "faq.broadcast.step5", "faq.broadcast.timeControl", "faq.broadcast.step6"]
       },
       { p: "faq.broadcast.moves" },
     ],

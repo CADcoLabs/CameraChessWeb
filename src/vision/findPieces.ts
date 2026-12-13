@@ -29,9 +29,9 @@ interface FindPiecesInput {
 export const findPieces = ({ model, video, setText, setFps, setRoi, moveTextRef, mode }: FindPiecesInput) => {
   const initial = useStore.getState();
   // Play mode reads only the user's move, once it is certain, as it goes to Lichess, which can't take it back; the
-  // opponent's moves come from Lichess, through the store (see below). Record mode times each move, for the PGN.
+  // opponent's moves come from Lichess, through the store (see below). Record and broadcast modes time each move, for the PGN.
   const recorder = createRecorder({
-    model, video, start: initial.game.start, timed: mode === "record", play: mode === "play",
+    model, video, start: initial.game.start, timed: (mode === "record") || (mode === "broadcast"), play: mode === "play",
     color: (mode === "play") ? initial.playColor : null,
     onUpdate: (game: Game) => {
       useStore.setState({ game });

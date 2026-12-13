@@ -154,6 +154,11 @@
     "selected": "Papan: {{number}}",
     "item": "Papan {{number}}"
   },
+  "timeControl": {
+    "select": "Pilih kontrol waktu",
+    "selected": "Kontrol waktu: {{name}}",
+    "none": "Tanpa jam"
+  },
   "play": {
     "selectGame": "Pilih permainan",
     "selectedGame": "Permainan: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Pasang kamera Anda (lihat \"Bagaimana cara memasang kamera?\").",
       "step4": "Pilih babak siaran dari <b>Pilih studi</b>. Hanya babak yang bisa Anda sunting yang ditampilkan.",
       "step5": "Pilih nomor papan, dari 1 sampai 64, dari <b>Pilih papan</b>.",
+      "timeControl": "Untuk menampilkan jam di Lichess, pilih kontrol waktu permainan dari <b>Pilih kontrol waktu</b>. Lichess menghitung jam dari waktu yang dipakai setiap langkah, jadi nilainya perkiraan.",
       "step6": "Tekan tombol rekam merah di atas video, atau tekan <b>K</b>, untuk mulai menyiarkan.",
       "moves": "Setiap langkah dikirim ke siaran begitu terdeteksi, bersama seluruh permainan sejauh ini. Jika pengiriman gagal karena masalah koneksi, galat muncul di bagian atas layar, dan langkah berikutnya akan melengkapi yang terlewat. Tidak ada yang dikirim ulang sampai saat itu, jadi jika langkah terakhir permainan gagal dikirim, periksa siaran di Lichess."
     },

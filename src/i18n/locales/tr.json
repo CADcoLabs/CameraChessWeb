@@ -154,6 +154,11 @@
     "selected": "Tahta: {{number}}",
     "item": "Tahta {{number}}"
   },
+  "timeControl": {
+    "select": "Zaman kontrolü seç",
+    "selected": "Zaman kontrolü: {{name}}",
+    "none": "Saatsiz"
+  },
   "play": {
     "selectGame": "Oyun seç",
     "selectedGame": "Oyun: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Kameranı yerleştir (bkz. \"Kamerayı nasıl yerleştiririm?\").",
       "step4": "Yayın turunu <b>Çalışma seç</b> menüsünden seç. Yalnızca düzenleyebildiğin turlar listelenir.",
       "step5": "1 ile 64 arasındaki tahta numarasını <b>Tahta seç</b> menüsünden seç.",
+      "timeControl": "Lichess'te saatleri göstermek için oyunun zaman kontrolünü <b>Zaman kontrolü seç</b> menüsünden seç. Lichess saatleri her hamlenin sürdüğü zamandan hesaplar, bu yüzden tahminidir.",
       "step6": "Yayını başlatmak için videonun üstündeki kırmızı kayıt düğmesine ya da <b>K</b> tuşuna bas.",
       "moves": "Her hamle algılandığı anda o ana kadarki tüm oyunla birlikte yayına gönderilir. Bir bağlantı sorunu yüzünden gönderim başarısız olursa ekranın üstünde bir hata görünür ve sonraki hamle eksik kalanı tamamlar. O zamana kadar hiçbir şey yeniden gönderilmez, bu yüzden oyunun son hamlesi gönderilemezse yayını Lichess'te kontrol et."
     },

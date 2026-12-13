@@ -154,6 +154,11 @@
     "selected": "Šachovnice: {{number}}",
     "item": "Šachovnice {{number}}"
   },
+  "timeControl": {
+    "select": "Vyber časovou kontrolu",
+    "selected": "Časová kontrola: {{name}}",
+    "none": "Bez hodin"
+  },
   "play": {
     "selectGame": "Vyber partii",
     "selectedGame": "Partie: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Nastav kameru (viz „Jak nastavím kameru?“).",
       "step4": "Vyber kolo přenosu v <b>Vyber studii</b>. Zobrazí se jen kola, která můžeš upravovat.",
       "step5": "Vyber číslo šachovnice, od 1 do 64, v <b>Vyber šachovnici</b>.",
+      "timeControl": "Chceš-li na Lichess zobrazit hodiny, vyber časovou kontrolu partie v <b>Vyber časovou kontrolu</b>. Lichess hodiny dopočítá z času každého tahu, takže jsou jen odhadem.",
       "step6": "Vysílání spustíš červeným tlačítkem nad videem nebo klávesou <b>K</b>.",
       "moves": "Každý tah se pošle do přenosu hned po rozpoznání, spolu s celou dosavadní partií. Pokud odeslání selže kvůli problému s připojením, nahoře na obrazovce se zobrazí chyba a další tah doplní, co chybělo. Do té doby se nic znovu neposílá, takže pokud se nepodaří odeslat poslední tah partie, zkontroluj přenos na Lichess."
     },

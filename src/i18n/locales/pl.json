@@ -154,6 +154,11 @@
     "selected": "Szachownica: {{number}}",
     "item": "Szachownica {{number}}"
   },
+  "timeControl": {
+    "select": "Wybierz tempo gry",
+    "selected": "Tempo gry: {{name}}",
+    "none": "Bez zegara"
+  },
   "play": {
     "selectGame": "Wybierz partię",
     "selectedGame": "Partia: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Ustaw kamerę (zobacz „Jak ustawić kamerę?”).",
       "step4": "Wybierz rundę transmisji z <b>Wybierz opracowanie</b>. Na liście są tylko rundy, które możesz edytować.",
       "step5": "Wybierz numer szachownicy, od 1 do 64, z <b>Wybierz szachownicę</b>.",
+      "timeControl": "Aby pokazać zegary na Lichess, wybierz tempo partii w <b>Wybierz tempo gry</b>. Lichess wylicza zegary z czasu każdego ruchu, więc są to szacunki.",
       "step6": "Naciśnij czerwony przycisk nagrywania nad wideo lub klawisz <b>K</b>, aby zacząć transmisję.",
       "moves": "Każdy ruch jest wysyłany do transmisji zaraz po rozpoznaniu, razem z całą dotychczasową partią. Jeśli wysyłanie nie powiedzie się z powodu problemu z połączeniem, u góry ekranu pojawi się błąd, a następny ruch uzupełni to, czego brakowało. Do tego czasu nic nie jest wysyłane ponownie, więc jeśli nie udało się wysłać ostatniego ruchu partii, sprawdź transmisję na Lichess."
     },

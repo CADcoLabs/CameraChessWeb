@@ -1,18 +1,20 @@
 import { useTranslation } from "react-i18next";
 import { Sidebar, SidebarSection, StudyButton, DeviceButton } from "../common";
 import type {
-  Camera, SetNumber, SetStringArray, SetStudy, Study
+  Camera, SetNumber, SetString, SetStringArray, SetStudy, Study
 } from "../../types";
 import BoardNumberButton from "./boardNumberButton";
+import TimeControlButton from "./timeControlButton";
 
 // Broadcasting is controlled from the bar over the camera (cameraControls.tsx)
 const BroadcastSidebar = ({ camera,
-  playing, text, setText, study, setStudy, boardNumber, setBoardNumber }: {
+  playing, text, setText, study, setStudy, boardNumber, setBoardNumber, timeControl, setTimeControl }: {
   camera: Camera,
   playing: boolean,
   text: string[], setText: SetStringArray,
   study: Study | null, setStudy: SetStudy,
-  boardNumber: number, setBoardNumber: SetNumber
+  boardNumber: number, setBoardNumber: SetNumber,
+  timeControl: string, setTimeControl: SetString
 }) => {
   const { t } = useTranslation();
 
@@ -24,6 +26,7 @@ const BroadcastSidebar = ({ camera,
         <DeviceButton camera={camera} disabled={playing} />
         <StudyButton study={study} setStudy={setStudy} onlyBroadcasts={true} disabled={playing} />
         <BoardNumberButton boardNumber={boardNumber} setBoardNumber={setBoardNumber} disabled={playing} />
+        <TimeControlButton timeControl={timeControl} setTimeControl={setTimeControl} disabled={playing} />
       </SidebarSection>
     </Sidebar>
   );
