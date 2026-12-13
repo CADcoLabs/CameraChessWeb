@@ -154,6 +154,11 @@
     "selected": "Tabla: {{number}}",
     "item": "Tabla {{number}}"
   },
+  "timeControl": {
+    "select": "Alege controlul de timp",
+    "selected": "Control de timp: {{name}}",
+    "none": "Fără ceas"
+  },
   "play": {
     "selectGame": "Alege o partidă",
     "selectedGame": "Partidă: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Poziționează camera (vezi „Cum îmi poziționez camera?”).",
       "step4": "Alege runda transmisiei din <b>Alege un studiu</b>. Apar doar rundele pe care le poți edita.",
       "step5": "Alege numărul tablei, de la 1 la 64, din <b>Alege o tablă</b>.",
+      "timeControl": "Pentru a afișa ceasurile pe Lichess, alege controlul de timp al partidei din <b>Alege controlul de timp</b>. Lichess calculează ceasurile din timpul fiecărei mutări, deci sunt estimări.",
       "step6": "Apasă butonul roșu de înregistrare de deasupra videoclipului sau tasta <b>K</b> ca să începi transmisia.",
       "moves": "Fiecare mutare e trimisă în transmisie imediat ce e detectată, împreună cu toată partida de până atunci. Dacă trimiterea eșuează din cauza unei probleme de conexiune, apare o eroare în partea de sus a ecranului, iar următoarea mutare completează ce a lipsit. Până atunci nu se retrimite nimic, așa că dacă ultima mutare a partidei nu se trimite, verifică transmisia pe Lichess."
     },

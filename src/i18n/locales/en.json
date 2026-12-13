@@ -154,6 +154,11 @@
     "selected": "Board: {{number}}",
     "item": "Board {{number}}"
   },
+  "timeControl": {
+    "select": "Select a Time Control",
+    "selected": "Time control: {{name}}",
+    "none": "No clock"
+  },
   "play": {
     "selectGame": "Select a Game",
     "selectedGame": "Game: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Set up your camera (see \"How do I set up my camera?\").",
       "step4": "Choose the broadcast round from <b>Select a Study</b>. Only rounds that you can edit are listed.",
       "step5": "Choose the board number, from 1 to 64, from <b>Select a Board</b>.",
+      "timeControl": "To show clocks on Lichess, choose the game's time control from <b>Select a Time Control</b>. Lichess works the clocks out from the time each move took, so they are estimates.",
       "step6": "Press the red record button over the video, or press <b>K</b>, to start broadcasting.",
       "moves": "Each move is sent to the broadcast as it is detected, with the whole game so far. If sending fails because of a connection problem, an error shows at the top of the screen, and the next move fills in what was missed. Nothing is sent again until then, so if the last move of the game fails to send, check the broadcast on Lichess."
     },

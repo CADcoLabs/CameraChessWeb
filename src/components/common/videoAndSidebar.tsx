@@ -9,6 +9,7 @@ import type { Mode, ModelRefs, Roi, Study } from "../../types";
 import RecordSidebar from "../record/recordSidebar";
 import UploadSidebar from "../upload/uploadSidebar";
 import BroadcastSidebar from "../broadcast/broadcastSidebar";
+import { UNKNOWN_TIME_CONTROL } from "../broadcast/timeControlButton";
 import { gameReset, makePgn, useGame } from "../../slices/gameSlice";
 import { describeLichessError, isTransientError, lichessPushRound } from "../../api/lichess";
 import { errorClear, errorShow } from "../../slices/errorSlice";
@@ -36,13 +37,15 @@ const PortraitWarning = () => {
 const VideoAndSidebar = ({ mode }: { mode: Mode }) => {
   const context = useOutletContext<ModelRefs>();
   const token: string = useUser().token;
-  const { moves, start, fen } = useGame();
+  const { moves, start, fen, times } = useGame();
   const isPortrait = useMediaQuery('(orientation: portrait)');
 
   const [text, setText] = useState<string[]>([]);
   const [playing, setPlaying] = useState<boolean>(false);
   const [study, setStudy] = useState<Study | null>(null);
   const [boardNumber, setBoardNumber] = useState<number>(-1);
+  // The PGN TimeControl tag, from which Lichess works out the clocks from each move's time
+  const [timeControl, setTimeControl] = useState<string>(UNKNOWN_TIME_CONTROL);
   // The region the recorder crops to once it finds the board, which reading the position uses too
   const [roi, setRoi] = useState<Roi | null>(null);
   const [canPlay, setCanPlay] = useState<boolean>(false);
@@ -92,11 +95,12 @@ const VideoAndSidebar = ({ mode }: { mode: Mode }) => {
       return;
     }
     
-    const broadcastPgn = makePgn({ moves, start }, {
+    const broadcastPgn = makePgn({ moves, start, times }, {
       Site: `${boardNumber}`,
       White: `White ${boardNumber}`,
       Black: `Black ${boardNumber}`,
       Board: `${boardNumber}`,
+      TimeControl: timeControl,
       Annotator: "ChessCam"
     });
     void lichessPushRound(token, broadcastPgn, study.id)
@@ -107,7 +111,7 @@ const VideoAndSidebar = ({ mode }: { mode: Mode }) => {
         const message: string = i18n.t("broadcast.updateFailed", { reason: describeLichessError(error) });
         errorShow({ source: "broadcast", message: isTransientError(error) ? i18n.t("broadcast.willRetry", { message }) : message });
       });
-  }, [boardNumber, mode, moves, start, study, token])
+  }, [boardNumber, mode, moves, start, study, timeControl, times, token])
 
   // A broadcast or engine error no longer applies once the page is left
   useEffect(() => {
@@ -129,6 +133,8 @@ const VideoAndSidebar = ({ mode }: { mode: Mode }) => {
     setText,
     boardNumber,
     setBoardNumber,
+    timeControl,
+    setTimeControl,
     setStudy,
     roi,
     setRoi,

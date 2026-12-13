@@ -154,6 +154,11 @@
     "selected": "Bàn: {{number}}",
     "item": "Bàn {{number}}"
   },
+  "timeControl": {
+    "select": "Chọn thể thức thời gian",
+    "selected": "Thể thức thời gian: {{name}}",
+    "none": "Không đồng hồ"
+  },
   "play": {
     "selectGame": "Chọn ván cờ",
     "selectedGame": "Ván cờ: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Đặt camera (xem \"Tôi đặt camera thế nào?\").",
       "step4": "Chọn vòng phát sóng trong <b>Chọn nghiên cứu</b>. Chỉ những vòng bạn có thể chỉnh sửa mới được liệt kê.",
       "step5": "Chọn số bàn, từ 1 đến 64, trong <b>Chọn bàn</b>.",
+      "timeControl": "Để hiển thị đồng hồ trên Lichess, hãy chọn thể thức thời gian của ván đấu trong <b>Chọn thể thức thời gian</b>. Lichess tính đồng hồ từ thời gian của mỗi nước đi, nên đây là ước tính.",
       "step6": "Nhấn nút ghi màu đỏ trên video, hoặc nhấn <b>K</b>, để bắt đầu phát sóng.",
       "moves": "Mỗi nước đi được gửi tới buổi phát sóng ngay khi được nhận dạng, kèm toàn bộ ván cờ tới lúc đó. Nếu gửi thất bại do lỗi kết nối, một lỗi hiện ở đầu màn hình, và nước đi tiếp theo sẽ bù phần bị thiếu. Không có gì được gửi lại cho tới lúc đó, nên nếu nước đi cuối cùng của ván không gửi được, hãy kiểm tra buổi phát sóng trên Lichess."
     },

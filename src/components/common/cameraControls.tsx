@@ -24,7 +24,7 @@ const MODES = {
 } as const satisfies Record<CameraMode, { start: string, badge: string | null, reset: boolean }>;
 
 // YouTube-style controls over the camera: start and pause in one button, a reset (record and broadcast), and how
-// long detection has been running for (record and broadcast). Like the moves' times in record mode, the time starts
+// long detection has been running for (record and broadcast). Like the moves' times in record and broadcast modes, the time starts
 // again when detection starts on a game without moves.
 const CameraControls = ({ mode, videoRef, playing, setPlaying, setText, blocked = null }: {
   mode: CameraMode,

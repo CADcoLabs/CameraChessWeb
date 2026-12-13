@@ -154,6 +154,11 @@
     "selected": "Tabuleiro: {{number}}",
     "item": "Tabuleiro {{number}}"
   },
+  "timeControl": {
+    "select": "Selecione um controle de tempo",
+    "selected": "Controle de tempo: {{name}}",
+    "none": "Sem relógio"
+  },
   "play": {
     "selectGame": "Selecione uma partida",
     "selectedGame": "Partida: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Posicione a câmera (veja \"Como posiciono a câmera?\").",
       "step4": "Escolha a rodada da transmissão em <b>Selecione um estudo</b>. Só aparecem as rodadas que você pode editar.",
       "step5": "Escolha o número do tabuleiro, de 1 a 64, em <b>Selecione um tabuleiro</b>.",
+      "timeControl": "Para mostrar relógios no Lichess, escolha o controle de tempo da partida em <b>Selecione um controle de tempo</b>. O Lichess calcula os relógios a partir do tempo de cada lance, então são estimativas.",
       "step6": "Pressione o botão vermelho de gravar sobre o vídeo, ou a tecla <b>K</b>, para começar a transmitir.",
       "moves": "Cada lance é enviado à transmissão assim que é detectado, com toda a partida até ali. Se o envio falhar por um problema de conexão, um erro aparece no topo da tela, e o próximo lance completa o que faltou. Nada é reenviado até lá, então, se o último lance da partida não for enviado, confira a transmissão no Lichess."
     },

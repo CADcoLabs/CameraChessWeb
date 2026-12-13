@@ -154,6 +154,11 @@
     "selected": "Brett: {{number}}",
     "item": "Brett {{number}}"
   },
+  "timeControl": {
+    "select": "Bedenkzeit wählen",
+    "selected": "Bedenkzeit: {{name}}",
+    "none": "Ohne Uhr"
+  },
   "play": {
     "selectGame": "Partie wählen",
     "selectedGame": "Partie: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Richte deine Kamera ein (siehe „Wie richte ich meine Kamera ein?“).",
       "step4": "Wähle die Runde der Übertragung unter <b>Studie wählen</b>. Nur Runden, die du bearbeiten kannst, werden aufgelistet.",
       "step5": "Wähle die Brettnummer, von 1 bis 64, unter <b>Brett wählen</b>.",
+      "timeControl": "Um auf Lichess Uhren anzuzeigen, wähle die Bedenkzeit der Partie unter <b>Bedenkzeit wählen</b>. Lichess berechnet die Uhren aus der Zeit, die jeder Zug gedauert hat, daher sind sie Schätzungen.",
       "step6": "Drück den roten Aufnahmeknopf über dem Video oder die Taste <b>K</b>, um die Übertragung zu starten.",
       "moves": "Jeder Zug wird gleich nach dem Erkennen mit der ganzen bisherigen Partie an die Übertragung gesendet. Schlägt das Senden wegen eines Verbindungsproblems fehl, erscheint oben auf dem Bildschirm ein Fehler, und der nächste Zug holt das Verpasste nach. Bis dahin wird nichts erneut gesendet. Wenn also der letzte Zug der Partie nicht gesendet werden kann, prüfe die Übertragung auf Lichess."
     },

@@ -53,8 +53,10 @@ afterEach(() => {
 });
 
 describe("findPieces", () => {
-  it("times moves in record mode, and reads only the user's move in play mode", () => {
+  it("times moves in record and broadcast modes, and reads only the user's move in play mode", () => {
     start("record");
+    expect(fake.options).toMatchObject({ timed: true, play: false });
+    start("broadcast");
     expect(fake.options).toMatchObject({ timed: true, play: false });
     start("play");
     expect(fake.options).toMatchObject({ timed: false, play: true });

@@ -59,6 +59,7 @@ const renderSidebar = async (mode: Mode, Sidebar: SidebarComponent, playing: boo
     canPlay: true,
     study: null, setStudy: noop,
     boardNumber: -1, setBoardNumber: noop,
+    timeControl: "?", setTimeControl: noop,
     setGameSelected: noop,
   };
 

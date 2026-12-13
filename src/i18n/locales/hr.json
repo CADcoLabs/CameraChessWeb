@@ -154,6 +154,11 @@
     "selected": "Ploča: {{number}}",
     "item": "Ploča {{number}}"
   },
+  "timeControl": {
+    "select": "Odaberi tempo igre",
+    "selected": "Tempo igre: {{name}}",
+    "none": "Bez sata"
+  },
   "play": {
     "selectGame": "Odaberi partiju",
     "selectedGame": "Partija: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Postavi kameru (vidi „Kako postaviti kameru?”).",
       "step4": "Odaberi kolo prijenosa u <b>Odaberi studiju</b>. Prikazuju se samo kola koja možeš uređivati.",
       "step5": "Odaberi broj ploče, od 1 do 64, u <b>Odaberi ploču</b>.",
+      "timeControl": "Za prikaz satova na Lichessu odaberi tempo igre u <b>Odaberi tempo igre</b>. Lichess izračunava satove iz vremena svakog poteza, pa su oni procjene.",
       "step6": "Pritisni crveni gumb za snimanje iznad videa, ili <b>K</b>, da počne prijenos.",
       "moves": "Svaki potez šalje se u prijenos čim se prepozna, zajedno s cijelom partijom do tog trenutka. Ako slanje ne uspije zbog problema s vezom, na vrhu zaslona pojavi se pogreška, a sljedeći potez nadopuni ono što je propušteno. Do tada se ništa ne šalje ponovno, pa ako posljednji potez partije ne bude poslan, provjeri prijenos na Lichessu."
     },

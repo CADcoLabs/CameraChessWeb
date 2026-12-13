@@ -60,6 +60,7 @@ interface RootState {
 type Mode = "record" | "upload" | "broadcast" | "play";
 
 type SetBoolean = React.Dispatch<React.SetStateAction<boolean>>
+type SetString = React.Dispatch<React.SetStateAction<string>>
 type SetStringArray = React.Dispatch<React.SetStateAction<string[]>>
 type SetNumber = React.Dispatch<React.SetStateAction<number>>
 type SetFps = React.Dispatch<React.SetStateAction<number | null>>
@@ -74,6 +75,6 @@ interface Camera {
 
 export type { 
   RootState, Study, Clock, User, EngineChoice, ModelRefs, Game, ErrorSource, AppError,
-  SetBoolean, SetStringArray, SetNumber, SetFps, Mode,
+  SetBoolean, SetString, SetStringArray, SetNumber, SetFps, Mode,
   SetStudy, VideoRef, Roi, SetRoi, Camera
 }

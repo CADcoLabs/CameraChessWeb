@@ -154,6 +154,11 @@
     "selected": "Bräde: {{number}}",
     "item": "Bräde {{number}}"
   },
+  "timeControl": {
+    "select": "Välj betänketid",
+    "selected": "Betänketid: {{name}}",
+    "none": "Ingen klocka"
+  },
   "play": {
     "selectGame": "Välj ett parti",
     "selectedGame": "Parti: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Ställ upp kameran (se ”Hur ställer jag upp kameran?”).",
       "step4": "Välj sändningens rond i <b>Välj en studie</b>. Bara ronder du kan redigera visas.",
       "step5": "Välj brädnummer, från 1 till 64, i <b>Välj ett bräde</b>.",
+      "timeControl": "För att visa klockor på Lichess väljer du partiets betänketid under <b>Välj betänketid</b>. Lichess räknar ut klockorna från tiden varje drag tog, så de är uppskattningar.",
       "step6": "Tryck på den röda inspelningsknappen över videon, eller på <b>K</b>, för att börja sända.",
       "moves": "Varje drag skickas till sändningen så snart det läses av, tillsammans med hela partiet hittills. Om det inte går att skicka på grund av anslutningsproblem visas ett fel högst upp på skärmen, och nästa drag fyller i det som missades. Inget skickas igen förrän dess, så om partiets sista drag inte går iväg, kontrollera sändningen på Lichess."
     },

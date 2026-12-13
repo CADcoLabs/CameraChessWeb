@@ -154,6 +154,11 @@
     "selected": "Échiquier : {{number}}",
     "item": "Échiquier {{number}}"
   },
+  "timeControl": {
+    "select": "Choisir une cadence",
+    "selected": "Cadence : {{name}}",
+    "none": "Sans pendule"
+  },
   "play": {
     "selectGame": "Choisir une partie",
     "selectedGame": "Partie : {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Installez votre caméra (voir « Comment installer ma caméra ? »).",
       "step4": "Choisissez la ronde de la diffusion dans <b>Choisir une étude</b>. Seules les rondes que vous pouvez modifier sont affichées.",
       "step5": "Choisissez le numéro d'échiquier, de 1 à 64, dans <b>Choisir un échiquier</b>.",
+      "timeControl": "Pour afficher les pendules sur Lichess, choisissez la cadence de la partie dans <b>Choisir une cadence</b>. Lichess calcule les pendules à partir du temps pris par chaque coup : ce sont donc des estimations.",
       "step6": "Appuyez sur le bouton rouge d'enregistrement au-dessus de la vidéo, ou sur la touche <b>K</b>, pour lancer la diffusion.",
       "moves": "Chaque coup est envoyé à la diffusion dès qu'il est détecté, avec toute la partie jusque-là. Si l'envoi échoue à cause d'un problème de connexion, une erreur s'affiche en haut de l'écran, et le coup suivant rattrape ce qui manquait. Rien n'est renvoyé d'ici là : si le dernier coup de la partie n'a pas pu être envoyé, vérifiez la diffusion sur Lichess."
     },

@@ -154,6 +154,11 @@
     "selected": "Bord: {{number}}",
     "item": "Bord {{number}}"
   },
+  "timeControl": {
+    "select": "Kies een bedenktijd",
+    "selected": "Bedenktijd: {{name}}",
+    "none": "Geen klok"
+  },
   "play": {
     "selectGame": "Kies een partij",
     "selectedGame": "Partij: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Stel je camera op (zie \"Hoe stel ik mijn camera op?\").",
       "step4": "Kies de ronde van de uitzending bij <b>Kies een studie</b>. Alleen rondes die je kunt bewerken staan in de lijst.",
       "step5": "Kies het bordnummer, van 1 tot 64, bij <b>Kies een bord</b>.",
+      "timeControl": "Om klokken op Lichess te tonen, kies je de bedenktijd van de partij via <b>Kies een bedenktijd</b>. Lichess berekent de klokken uit de tijd die elke zet kostte, dus het zijn schattingen.",
       "step6": "Druk op de rode opnameknop boven de video, of op <b>K</b>, om de uitzending te starten.",
       "moves": "Elke zet wordt naar de uitzending gestuurd zodra hij herkend is, samen met de hele partij tot dan toe. Als het versturen mislukt door een verbindingsprobleem, verschijnt er bovenaan het scherm een foutmelding, en vult de volgende zet aan wat er gemist is. Tot dan wordt er niets opnieuw verstuurd, dus als de laatste zet van de partij niet verstuurd kon worden, controleer dan de uitzending op Lichess."
     },

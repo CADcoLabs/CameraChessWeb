@@ -154,6 +154,11 @@
     "selected": "Tablero: {{number}}",
     "item": "Tablero {{number}}"
   },
+  "timeControl": {
+    "select": "Elige un control de tiempo",
+    "selected": "Control de tiempo: {{name}}",
+    "none": "Sin reloj"
+  },
   "play": {
     "selectGame": "Elige una partida",
     "selectedGame": "Partida: {{opponent}}",
@@ -265,6 +270,7 @@
       "step3": "Coloca la cámara (consulta «¿Cómo coloco la cámara?»).",
       "step4": "Elige la ronda de la retransmisión en <b>Elige un estudio</b>. Solo aparecen las rondas que puedes editar.",
       "step5": "Elige el número de tablero, del 1 al 64, en <b>Elige un tablero</b>.",
+      "timeControl": "Para mostrar relojes en Lichess, elige el control de tiempo de la partida en <b>Elige un control de tiempo</b>. Lichess calcula los relojes a partir del tiempo de cada jugada, así que son aproximados.",
       "step6": "Pulsa el botón rojo de grabar sobre el video, o pulsa <b>K</b>, para empezar a retransmitir.",
       "moves": "Cada jugada se envía a la retransmisión en cuanto se detecta, junto con toda la partida hasta ese momento. Si el envío falla por un problema de conexión, aparece un error en la parte superior de la pantalla y la siguiente jugada completa lo que faltaba. No se vuelve a enviar nada hasta entonces, así que si falla el envío de la última jugada de la partida, comprueba la retransmisión en Lichess."
     },
